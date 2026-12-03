@@ -25,7 +25,45 @@ a {
 
 form {
    background-color: #283593;
-   padding: 16px;
+   padding: 10px 20px;
    border-radius: 8px;
+   margin: 30px 0;
+   border: 2px solid gold;
+}
+
+.destaque {
+    color: #15a038;
+    background-color: #111547;
+    border-radius: 10% ;
+}
+
+p {
+    color: white;
+}
+
+#intro {
+    color: lightgreen;
+}
+
+header {
+    text-align: center;
+    border-bottom: #3345ce;
+    padding: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    border-top:#3345ce;
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
 }
 
