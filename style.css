@@ -90,23 +90,64 @@ nav {
 .links {
     padding: 20px;
     
+    
 
 }
 
 .link {
-    padding: 20px;
     list-style: none;
-    border: 2px solid #111547;
+    
     margin-top: 10px;
     background-color: #1e2475;
+    border: 2px solid transparent;      /* reserva as 4 bordas */
+    border-bottom-color: #111547;       /* depois colore só as que você quer */
+    border-left-color: #111547;
+    
+
 
 }
 
+.link a {
+    display: block;
+    padding: 20px;
+    transition: background-color 0.2s;  /* mudança suave */
+}
+
+.link:hover {
+    background-color: #111547;
+    text-decoration: none; /* Opcional: remove o sublinhado já que o bloco todo virou botão */
+   
+}
+
+
+
+
+
+
+
 .listas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 0;
+    gap: 20px;
+
+
 
 }
 
 .lista {
+    text-align: center;
+    list-style: none;
+    padding: 20px;
+    list-style: none;
+    border-bottom: 2px solid #111547;
+    border-left: 2px solid #111547;
+    margin-top: 10px;
+    background-color: #1e2475;
+    
     
 }
 
