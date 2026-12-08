@@ -1,3 +1,20 @@
+:root {
+    --azul-escuro: #111547;
+    --azul-medio: #1e2475;
+    --azul-claro: #3345ce;
+
+
+    --cor-superficie: var(--azul-escuro);
+    --cor-superficie-clara: var(--azul-medio);
+    --cor-borda: var(--azul-claro);
+
+
+
+
+}
+
+
+
 body {
     background-color: #1a237e;
     color: #e8eaf6;
@@ -21,7 +38,7 @@ body {
 }
 
 .cartao {
-    background-color: #111547;
+    background-color: var(--cor-superficie);
     padding: 10px;
     border-radius: 10px;
     border: 2px solid #373ea0;
@@ -71,13 +88,13 @@ form {
 
 .destaque {
     color: #15a038;
-    background-color: #111547;
-    border-radius: 10% ;
+    background-color: var(--cor-superficie);
+    border-radius: 10% 
 }
 
 header {
     text-align: center;
-    border-bottom: 2px solid #3345ce;
+    border-bottom: 2px solid var(--cor-borda);
     padding: 10px;
 }
 nav {
@@ -98,10 +115,10 @@ nav {
     list-style: none;
     
     margin-top: 10px;
-    background-color: #1e2475;
+    background-color: var(--cor-superficie-clara);
     border: 2px solid transparent;      /* reserva as 4 bordas */
-    border-bottom-color: #111547;       /* depois colore só as que você quer */
-    border-left-color: #111547;
+    border-bottom-color: var(--cor-superficie);       /* depois colore só as que você quer */
+    border-left-color: var(--cor-superficie);
     
 
 
@@ -114,7 +131,7 @@ nav {
 }
 
 .link:hover {
-    background-color: #111547;
+    background-color: var(--cor-superficie);
     text-decoration: none; /* Opcional: remove o sublinhado já que o bloco todo virou botão */
    
 }
@@ -143,10 +160,10 @@ nav {
     list-style: none;
     padding: 20px;
     list-style: none;
-    border-bottom: 2px solid #111547;
-    border-left: 2px solid #111547;
+    border-bottom: 2px solid var(--cor-superficie);
+    border-left: 2px solid var(--cor-superficie);
     margin-top: 10px;
-    background-color: #1e2475;
+    background-color: var(--cor-superficie-clara);
     
     
 }
@@ -156,7 +173,7 @@ a:hover {
 }
 
 footer {
-    border-top:2px solid #3345ce;
+    border-top:2px solid var(--cor-borda);
     margin-top: 10px;
     padding: 10px;
     text-align: center;
