@@ -1,39 +1,45 @@
 :root {
+
+    /* paleta de cores*/
     --azul-escuro: #111547;
-    --azul-medio: #1e2475;
     --azul-principal: #1a237e;
     --azul-claro: #3345ce;
     --branco: #e8eaf6;
-    --dourado: rgb(255, 239, 19);
-    --azul-tenso: #283593;
-    --verde: #fcec11;
-    --azul-hortensia: #82b1ff;
-
+    --azul-hortensia: #81b0fc;
+    --dourado: rgb(255, 239, 19); 
     
+      
+    /*papéis*/
     --cor-fundo: var(--branco);
     --cor-texto: var(--azul-escuro);
-    --cor-superficie: var(--azul-claro);
+    --cor-superficie: var(--azul-principal);
+    --cor-texto-superficie: var(--branco);
     --cor-superficie-clara: var(--azul-hortensia); 
     --cor-borda: var(--azul-hortensia);
     --cor-titulo: var(--azul-principal);
-    --cor-forma: var(--azul-claro);
-    --cor-destaque: var(--verde);
-    --cor-link: var(--azul-medio);
+    --cor-link: var(--azul-principal);
+    --cor-link-hover: var(--azul-claro);
+    --cor-destaque: var(--dourado);
+    --cor-texto-destaque: var(--azul-escuro);
+    
+    
 
 }
 
 @media (prefers-color-scheme: dark){
     :root {
     
-   --cor-superficie: var(--azul-escuro);
-    --cor-superficie-clara: var(--azul-medio);
     --cor-fundo: var(--azul-principal);
-    --cor-borda: var(--azul-claro);
     --cor-texto: var(--branco);
+    --cor-superficie: var(--azul-claro);
+    --cor-texto-superficie: var(--branco);
+    --cor-superficie-clara: var(--azul-escuro); 
+    --cor-borda: var(--azul-claro);
     --cor-titulo: var(--dourado);
-    --cor-forma: var(--azul-tenso);
-    --cor-destaque: var(--verde);
     --cor-link: var(--azul-hortensia);
+    --cor-link-hover: var(--branco);
+    --cor-destaque: var(--dourado);
+    --cor-texto-destaque: var(--azul-escuro);
     
 }
 }
