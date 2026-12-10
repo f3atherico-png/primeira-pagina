@@ -1,23 +1,48 @@
 :root {
     --azul-escuro: #111547;
     --azul-medio: #1e2475;
+    --azul-principal: #1a237e;
     --azul-claro: #3345ce;
+    --branco: #e8eaf6;
+    --dourado: rgb(255, 239, 19);
+    --azul-tenso: #283593;
+    --verde: #fcec11;
+    --azul-hortensia: #82b1ff;
 
+    
+    --cor-fundo: var(--branco);
+    --cor-texto: var(--azul-escuro);
+    --cor-superficie: var(--azul-claro);
+    --cor-superficie-clara: var(--azul-hortensia); 
+    --cor-borda: var(--azul-hortensia);
+    --cor-titulo: var(--azul-principal);
+    --cor-forma: var(--azul-claro);
+    --cor-destaque: var(--verde);
+    --cor-link: var(--azul-medio);
 
-    --cor-superficie: var(--azul-escuro);
+}
+
+@media (prefers-color-scheme: dark){
+    :root {
+    
+   --cor-superficie: var(--azul-escuro);
     --cor-superficie-clara: var(--azul-medio);
+    --cor-fundo: var(--azul-principal);
     --cor-borda: var(--azul-claro);
-
-
-
-
+    --cor-texto: var(--branco);
+    --cor-titulo: var(--dourado);
+    --cor-forma: var(--azul-tenso);
+    --cor-destaque: var(--verde);
+    --cor-link: var(--azul-hortensia);
+    
+}
 }
 
 
 
 body {
-    background-color: #1a237e;
-    color: #e8eaf6;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
     font-family: Arial, sans-serif;
     line-height: 1.6;
     max-width: 800px;
@@ -38,10 +63,10 @@ body {
 }
 
 .cartao {
-    background-color: var(--cor-superficie);
+    background-color: var(--cor-superficie-clara);
     padding: 10px;
     border-radius: 10px;
-    border: 2px solid #373ea0;
+    border: 2px solid var(--cor-titulo);
     flex: 1 1 200px;
     text-align: center;
 
@@ -49,7 +74,7 @@ body {
 
 .cartao h3 {
     margin-top: 0;
-    color: #515cf8;
+    color: var(--cor-titulo);
     
     
 }
@@ -57,19 +82,19 @@ body {
 
 
 h1 {
-    color: gold;
+    color: var(--cor-titulo);
     text-align: center;
     font-size: 36px;
 }
 
 h2 {
-    color: #ffe082;
+    color: var(--cor-titulo);
     text-align: center;
 
 }
 
 a {
-    color: #82b1ff;
+    color: var(--cor-link);
     text-decoration: none;
 }
 
@@ -78,17 +103,17 @@ form {
    justify-content: center;
    align-items: center;
    flex-direction: column;
-   background-color: #283593;
+   background-color: var(--cor-superficie-clara);
    padding: 10px 20px;
    border-radius: 8px;
    margin: 30px 0;
-   border: 2px solid gold;
+   border: 2px solid var(--cor-titulo);
    gap: 20px;
 }
 
 .destaque {
-    color: #15a038;
-    background-color: var(--cor-superficie);
+    color: var(--cor-destaque);
+    background-color: var(--cor-superficie-clara);
     border-radius: 10% 
 }
 
@@ -170,6 +195,7 @@ nav {
 
 a:hover {
     text-decoration: underline;
+    color: var(--azul-hortensia);
 }
 
 footer {
