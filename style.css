@@ -159,11 +159,14 @@ nav {
 .link a {
     display: block;
     padding: 20px;
+    transition: background-color 0.2s;  /* mudança suave */
+   
 }
 
 .link:hover a{
     background-color: var(--cor-superficie);
     text-decoration: none; /* Opcional: remove o sublinhado já que o bloco todo virou botão */
+    color: var(--cor-texto-superficie)
    
 }
 
