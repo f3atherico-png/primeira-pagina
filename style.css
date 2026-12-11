@@ -118,9 +118,9 @@ form {
 }
 
 .destaque {
-    color: var(--cor-destaque);
-    background-color: var(--cor-superficie-clara);
-    border-radius: 10% 
+    color: var(--cor-texto-destaque);
+    background-color: var(--cor-destaque);
+    border-radius: 10%; 
 }
 
 header {
@@ -150,6 +150,7 @@ nav {
     border: 2px solid transparent;      /* reserva as 4 bordas */
     border-bottom-color: var(--cor-superficie);       /* depois colore só as que você quer */
     border-left-color: var(--cor-superficie);
+    transition: background-color 0.2s;  /* mudança suave */
     
 
 
@@ -158,20 +159,13 @@ nav {
 .link a {
     display: block;
     padding: 20px;
-    transition: background-color 0.2s;  /* mudança suave */
 }
 
-.link:hover {
+.link:hover a{
     background-color: var(--cor-superficie);
     text-decoration: none; /* Opcional: remove o sublinhado já que o bloco todo virou botão */
    
 }
-
-
-
-
-
-
 
 .listas {
     display: flex;
@@ -190,7 +184,6 @@ nav {
     text-align: center;
     list-style: none;
     padding: 20px;
-    list-style: none;
     border-bottom: 2px solid var(--cor-superficie);
     border-left: 2px solid var(--cor-superficie);
     margin-top: 10px;
@@ -201,7 +194,7 @@ nav {
 
 a:hover {
     text-decoration: underline;
-    color: var(--azul-hortensia);
+    color: var(--cor-link-hover);
 }
 
 footer {
@@ -225,3 +218,5 @@ figcaption {
     text-align: center;
     color: var(--cor-superficie);
 }
+
+
